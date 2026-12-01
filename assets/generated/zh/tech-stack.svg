@@ -16,17 +16,17 @@
 
     <g transform="translate(30, 65)">
       <text x="0" y="0" fill="#94a3b8" font-size="11" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', sans-serif" dominant-baseline="middle">JavaScript</text>
-      <rect x="110" y="-6" width="191.2" height="12" rx="3" fill="#f1e05a" opacity="0.85">
-        <animate attributeName="width" from="0" to="191.2" dur="0.8s" begin="0.0s" fill="freeze"/>
+      <rect x="110" y="-6" width="190.8" height="12" rx="3" fill="#f1e05a" opacity="0.85">
+        <animate attributeName="width" from="0" to="190.8" dur="0.8s" begin="0.0s" fill="freeze"/>
       </rect>
-      <text x="320" y="0" fill="#64748b" font-size="10" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', 'Microsoft YaHei Mono', 'Noto Sans Mono CJK SC', monospace" dominant-baseline="middle">95.6%</text>
+      <text x="320" y="0" fill="#64748b" font-size="10" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', 'Microsoft YaHei Mono', 'Noto Sans Mono CJK SC', monospace" dominant-baseline="middle">95.4%</text>
     </g>
     <g transform="translate(30, 87)">
       <text x="0" y="0" fill="#94a3b8" font-size="11" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', sans-serif" dominant-baseline="middle">Python</text>
-      <rect x="110" y="-6" width="6.0" height="12" rx="3" fill="#3572A5" opacity="0.85">
-        <animate attributeName="width" from="0" to="6.0" dur="0.8s" begin="0.1s" fill="freeze"/>
+      <rect x="110" y="-6" width="6.4" height="12" rx="3" fill="#3572A5" opacity="0.85">
+        <animate attributeName="width" from="0" to="6.4" dur="0.8s" begin="0.1s" fill="freeze"/>
       </rect>
-      <text x="320" y="0" fill="#64748b" font-size="10" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', 'Microsoft YaHei Mono', 'Noto Sans Mono CJK SC', monospace" dominant-baseline="middle">3.0%</text>
+      <text x="320" y="0" fill="#64748b" font-size="10" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', 'Microsoft YaHei Mono', 'Noto Sans Mono CJK SC', monospace" dominant-baseline="middle">3.2%</text>
     </g>
     <g transform="translate(30, 109)">
       <text x="0" y="0" fill="#94a3b8" font-size="11" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', sans-serif" dominant-baseline="middle">PHP</text>
